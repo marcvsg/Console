@@ -1,0 +1,17 @@
+{
+  "name": "habbo-monitor-bot",
+  "version": "1.0.0",
+  "description": "Bot do Discord para monitorar alterações nos arquivos do Habbo",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "@discordjs/rest": "^2.2.0",
+    "discord-api-types": "^0.37.64",
+    "dotenv": "^16.4.1",
+    "node-fetch": "^2.7.0",
+    "crypto": "^1.0.1"
+  }
+}
