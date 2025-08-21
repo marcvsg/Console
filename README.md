@@ -1,4 +1,4 @@
-# Bot de Monitoramento Habbo
+# Bot de Monitoramento de External Texts
 
 Este bot do Discord monitora alterações nos arquivos de texto externos do Habbo Hotel.
 
@@ -27,7 +27,7 @@ DISCORD_CHANNEL_ID=id_do_canal_aqui
 
 3. Para obter o token do bot:
 
-   - Acesse o [Portal de Desenvolvedores do Discord](https://discord.com/developers/applications)
+   - Acesse o [Portal de Desenvolvedores do Discord] (https://discord.com/developers/applications)
    - Crie uma nova aplicação
    - Vá para a seção "Bot"
    - Clique em "Add Bot"
@@ -55,12 +55,12 @@ npm start
 
 ## Funcionalidades
 
-- Monitora alterações nos arquivos de texto externos do Habbo Hotel
+- Monitora alterações nos arquivos de texto externos
 - Envia notificações no canal do Discord quando detecta alterações
-- Verifica as alterações a cada 5 minutos
+- Verifica as alterações a cada 5 minutos (!!!!!!!)
 - Exibe o hash MD5 do conteúdo antes e depois da alteração
 
-## Observações
+## Observações IMPORTANTES!!!
 
 - O bot precisa ter permissões para enviar mensagens no canal especificado
 - Certifique-se de que o bot está online e tem acesso ao canal
